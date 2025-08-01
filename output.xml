@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.0 (Python 3.12.1 on win32)" generated="2024-01-30T19:39:39.796790" rpa="false" schemaversion="5">
+<suite id="s1" name="Login Test" source="C:\Users\AMIT KUMAR\PycharmProjects\Automation_Python\OrangeHRM\Test cases\Login_Test.robot">
+<test id="s1-t1" name="This is first login test case for Orange HRM Application" line="9">
+<status status="FAIL" start="2024-01-30T19:39:39.819872" elapsed="0.000952">Test cannot be empty.</status>
+</test>
+<test id="s1-t2" name="[documentation] Orange HRM Login Test" line="10">
+<status status="FAIL" start="2024-01-30T19:39:39.822385" elapsed="0.000000">Test cannot be empty.</status>
+</test>
+<test id="s1-t3" name="[tags] Smoke Test" line="11">
+<kw name="Open Browser https://opensource-demo.orangehrmlive.com/web/index.php/auth/login">
+<msg time="2024-01-30T19:39:39.824414" level="FAIL">No keyword with name 'Open Browser https://opensource-demo.orangehrmlive.com/web/index.php/auth/login' found.</msg>
+<status status="FAIL" start="2024-01-30T19:39:39.824414" elapsed="0.000000">No keyword with name 'Open Browser https://opensource-demo.orangehrmlive.com/web/index.php/auth/login' found.</status>
+</kw>
+<status status="FAIL" start="2024-01-30T19:39:39.823391" elapsed="0.001023">No keyword with name 'Open Browser https://opensource-demo.orangehrmlive.com/web/index.php/auth/login' found.</status>
+</test>
+<doc>Test login functionality</doc>
+<status status="FAIL" start="2024-01-30T19:39:39.798696" elapsed="0.026695"/>
+</suite>
+<statistics>
+<total>
+<stat pass="0" fail="3" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat pass="0" fail="3" skip="0" id="s1" name="Login Test">Login Test</stat>
+</suite>
+</statistics>
+<errors>
+<msg time="2024-01-30T19:39:39.818814" level="ERROR">Error in file 'C:\Users\AMIT KUMAR\PycharmProjects\Automation_Python\OrangeHRM\Test cases\Login_Test.robot' on line 3: Importing library 'SeleniumLibrary' failed: ModuleNotFoundError: No module named 'SeleniumLibrary'
+Traceback (most recent call last):
+  None
+PYTHONPATH:
+  C:\Users\AMIT KUMAR\PycharmProjects\Automation_Python
+  C:\Program Files\Python312\python312.zip
+  C:\Program Files\Python312\DLLs
+  C:\Program Files\Python312\Lib
+  C:\Program Files\Python312
+  C:\Users\AMIT KUMAR\AppData\Roaming\Python\Python312\site-packages
+  C:\Program Files\Python312\Lib\site-packages</msg>
+</errors>
+</robot>
